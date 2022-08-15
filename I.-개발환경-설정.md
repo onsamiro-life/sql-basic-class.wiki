@@ -77,6 +77,7 @@ XE =
 #### SQL Developer 설정
 * 도구>환경설정 창을 열어 날짜 형식을 변경합니다.
 ![image](https://user-images.githubusercontent.com/111207627/184616253-c963e3dd-face-4957-9d48-d6aae8715f7b.png)<BR>
+
 | 항목 | 변경형식 |
 |----|------------------|
 | 날짜형식 | YYYY/MM/DD HH24:MI:SS |
