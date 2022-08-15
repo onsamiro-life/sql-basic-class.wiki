@@ -64,9 +64,10 @@ select 'X' from dual;
 C:\app\user\product\21c\homes\OraDB21Home1\network\admin
 ```
 ```
+* tnsnames.ora 중 발췌
 XE =
   (DESCRIPTION =
-    (ADDRESS = (PROTOCOL = TCP)(HOST = DESKTOP-55HR556)(PORT = **1522**))
+    (ADDRESS = (PROTOCOL = TCP)(HOST = DESKTOP-55HR556)(PORT = 1522))
     (CONNECT_DATA =
       (SERVER = DEDICATED)
       (SERVICE_NAME = XE)
