@@ -4,16 +4,16 @@
 ---
 <ol>
  <li>
-    <ol> ### 먼저 소프트웨어 다운로드 위한 오라클사이트 계정 생성합니다.<br>
+    <ul>**먼저 소프트웨어 다운로드 위한 오라클사이트 계정 생성합니다.**
       <li>[오라클 사이트](https://www.oracle.com/kr/index.html) 접속합니다.</li>
       <li>우측 상단에 "계정보기"를 클릭하여 계정을 만들고 생성된 계정으로 로그인합니다.</li>
-    </ol>
+    </ul>
  </li>
  <li>
-    <ol> ### 오라클 XE를 다운로드 받습니다.<br>
+    <ul>**오라클 XE를 다운로드 받습니다.**<br>
       <li>[오라클 XE 다운로드](https://www.oracle.com/database/technologies/xe-downloads.html)</li>
       <li>각 개발PC 환경에 맞는 버전을 다운로드 받습니다. 저는 Window 64bit입니다.<br>[Oracle Database 21c Express Edition for Windows x64](https://download.oracle.com/otn-pub/otn_software/db-express/OracleXE213_Win64.zip)</li>
-    </ol>
+    </ul>
  </li>
  <li></li>
 </ol>
