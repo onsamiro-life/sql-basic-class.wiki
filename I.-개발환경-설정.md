@@ -2,6 +2,7 @@
 오라클 Client로는 SQL Developer를 사용할 생각입니다.
 
 ---
+
 ## 1.오라클 사이트 계정생성
 <ul><b>먼저 소프트웨어 다운로드 위한 오라클사이트 계정 생성합니다.</b>
   <li>[오라클 사이트](https://www.oracle.com/kr/index.html) 접속합니다.</li>
@@ -26,6 +27,7 @@
   <li>[SQL Developer 다운로드](https://www.oracle.com/database/sqldeveloper/technologies/download)</li>
   <li>Windows 32-bit/64-bit</li>
 </ul>
+
 ---
 
 # 3. 소프트웨어 설치
@@ -55,7 +57,14 @@
   <li>Windows 검색창에 SQL PLUS를 입력해서 실행해 봐요.<br>
 ![image](https://user-images.githubusercontent.com/111207627/184584342-57365521-97fc-4f13-83d9-a9890383808b.png)
   </li>
-  <li></li>
+  <li>SQL PLUS 프롬프트가 뜨면 사용자명과 앞서 오라클 설치시 입력했던 비밀번호를 입력해 봅니다.<br>
+![image](https://user-images.githubusercontent.com/111207627/184584888-1516bb91-70a9-470a-8ac6-d80b5e520d6f.png)
+  </li>
+  <li>쿼리 한번 날려 봅시다. 
+  '''
+select 'X' from dual;
+'''
+  </li>
 </ul>
 
 
