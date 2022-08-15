@@ -33,11 +33,10 @@
 # 3. 소프트웨어 설치
 ### 3.1 JDK 설치
 <ul><b>다운 받은 파일을 더블 클릭하여 JDK를 설치합니다.</b>
-  <li>
-![image](https://user-images.githubusercontent.com/111207627/184583627-8354757e-7090-4c33-aa60-5ddae25a424b.png)
-</li>
 <li>Next~를 클릭하며 설치를 완료해 봅니다.</li>
 </ul>
+![image](https://user-images.githubusercontent.com/111207627/184583627-8354757e-7090-4c33-aa60-5ddae25a424b.png)
+
 ### 3.2 오라클 XE 설치
 <ul><b>다운 받은 zip파일 압축을 풀어 주세요.</b>
   <li>OracleXE213_Win64\setup.exe를 "관리자 권한으로 실행"을 합니다.</li>
