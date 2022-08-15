@@ -6,7 +6,7 @@
 ---
 
 ## 목차
-<ol>
+<ol type='I'>
  <li></li>
  <li></li>
  <li></li>
