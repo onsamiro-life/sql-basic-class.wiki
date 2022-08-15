@@ -3,38 +3,34 @@
 
 ---
 
-## 1.오라클 사이트 계정생성
+## 1. 오라클 사이트 계정생성
 #### 먼저 소프트웨어 다운로드 위한 오라클사이트 계정 생성합니다.
 * [오라클 사이트](https://www.oracle.com/kr/index.html) 접속합니다.
 * 우측 상단에 "계정보기"를 클릭하여 계정을 만들고 생성된 계정으로 로그인합니다.
 
-## 2.소프트웨어 다운로드
+## 2. 소프트웨어 다운로드
 ### 2.1 오라클 XE 
-<ul><b>오라클 XE를 다운로드 받습니다.</b><br>
-  <li>[오라클 XE 다운로드](https://www.oracle.com/database/technologies/xe-downloads.html)</li>
-  <li>각 개발PC 환경에 맞는 버전을 다운로드 받습니다. 저는 Window 64bit입니다.<br>[Oracle Database 21c Express Edition for Windows x64](https://download.oracle.com/otn-pub/otn_software/db-express/OracleXE213_Win64.zip)</li>
-</ul>
+#### 오라클 XE를 다운로드 받습니다.
+* [오라클 XE 다운로드](https://www.oracle.com/database/technologies/xe-downloads.html)
+* 각 개발PC 환경에 맞는 버전을 다운로드 받습니다. 저는 Window 64bit입니다.<br>[Oracle Database 21c Express Edition for Windows x64](https://download.oracle.com/otn-pub/otn_software/db-express/OracleXE213_Win64.zip)
 
 ### 2.2 JDK 다운로드
-<ul><b>JDK를 다운 받습니다. 오라클 설치시에 필요해요. 이미 설치되어 있는 사람도 있을텐데. 그렇다면 Skip</b>
-  <li>[JDK 다운로드](https://www.oracle.com/java/technologies/downloads/#java11-windows)</li>
-  <li>windows / x64 Installer : jdk-11.0.16_windows-x64_bin.exe</li>
-</ul>
+#### JDK를 다운 받습니다. 오라클 설치시에 필요해요. 이미 설치되어 있는 사람도 있을텐데. 그렇다면 Skip
+* [JDK 다운로드](https://www.oracle.com/java/technologies/downloads/#java11-windows)
+* windows / x64 Installer : jdk-11.0.16_windows-x64_bin.exe
 
 ### 2.3 developer 다운로드
-<ul><b>오라클 클라이언트로는 SQL developer를 사용하겠습니다. SQL Plus, Toad, Orange 등 가지고 계신 SW가 있다면 그걸 상요하면 됩니다.</b>
-  <li>[SQL Developer 다운로드](https://www.oracle.com/database/sqldeveloper/technologies/download)</li>
-  <li>Windows 32-bit/64-bit</li>
-</ul>
+#### 오라클 클라이언트로는 SQL developer를 사용하겠습니다. SQL Plus, Toad, Orange 등 가지고 계신 SW가 있다면 그걸 상요하면 됩니다.
+* [SQL Developer 다운로드](https://www.oracle.com/database/sqldeveloper/technologies/download)
+* Windows 32-bit/64-bit
 
 ---
 
-# 3. 소프트웨어 설치
+## 3. 소프트웨어 설치
 ### 3.1 JDK 설치
-<ul><b>다운 받은 파일을 더블 클릭하여 JDK를 설치합니다.</b>
-<li>Next~를 클릭하며 설치를 완료해 봅니다.</li>
-</ul>
-![image](https://user-images.githubusercontent.com/111207627/184583627-8354757e-7090-4c33-aa60-5ddae25a424b.png)
+#### 다운 받은 파일을 더블 클릭하여 JDK를 설치합니다.
+* Next~를 클릭하며 설치를 완료해 봅니다.
+ ![image](https://user-images.githubusercontent.com/111207627/184583627-8354757e-7090-4c33-aa60-5ddae25a424b.png)
 
 ### 3.2 오라클 XE 설치
 <ul><b>다운 받은 zip파일 압축을 풀어 주세요.</b>
