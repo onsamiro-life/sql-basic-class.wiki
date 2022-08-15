@@ -17,3 +17,16 @@ ORA-65096: 공통 사용자 또는 롤 이름이 부적합합니다.
 ALTER SESSION SET "_ORACLE_SCRIPT"=true;
 ```
 * 그리고 다시 계정 생성 스크립트를 실행합니다.
+
+## 2. 권한부여
+#### 우리는 방금 생성한 사용자에게 관리자 권한을 줄꺼에요.
+```
+GRANT RESOURCE, CONNECT, DBA   TO sqlgod;
+      [Option]  [Option] [Option] [유저명)
+```
+
+|Option| 설명|
+|---|---|
+|RESOURCE|개체생성, 변경, 삭제할 수 있는 권한|
+|CONNECT|데이터베이스에 연결할 수 있는 권한|
+|DBA|관리자 권한|
