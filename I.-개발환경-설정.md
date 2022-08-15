@@ -2,37 +2,31 @@
 오라클 Client로는 SQL Developer를 사용할 생각입니다.
 
 ---
-<ol>
- <li>
-    <ul>**먼저 소프트웨어 다운로드 위한 오라클사이트 계정 생성합니다.**
-      <li>[오라클 사이트](https://www.oracle.com/kr/index.html) 접속합니다.</li>
-      <li>우측 상단에 "계정보기"를 클릭하여 계정을 만들고 생성된 계정으로 로그인합니다.</li>
-    </ul>
- </li>
- <li>
-    <ul>**오라클 XE를 다운로드 받습니다.**<br>
-      <li>[오라클 XE 다운로드](https://www.oracle.com/database/technologies/xe-downloads.html)</li>
-      <li>각 개발PC 환경에 맞는 버전을 다운로드 받습니다. 저는 Window 64bit입니다.<br>[Oracle Database 21c Express Edition for Windows x64](https://download.oracle.com/otn-pub/otn_software/db-express/OracleXE213_Win64.zip)</li>
-    </ul>
- </li>
- <li></li>
-</ol>
+## 1.오라클 사이트 계정생성
+<ul>**먼저 소프트웨어 다운로드 위한 오라클사이트 계정 생성합니다.**
+  <li>[오라클 사이트](https://www.oracle.com/kr/index.html) 접속합니다.</li>
+  <li>우측 상단에 "계정보기"를 클릭하여 계정을 만들고 생성된 계정으로 로그인합니다.</li>
+</ul>
 
-# 1.2 다운로드
-## Oracle 19c 다운로드
-* https://www.oracle.com/kr/database/technologies/oracle-database-software-downloads.html#19c)
-* 
+## 2.소프트웨어 다운로드
+### 2.1 오라클 XE 
+<ul>**오라클 XE를 다운로드 받습니다.**<br>
+  <li>[오라클 XE 다운로드](https://www.oracle.com/database/technologies/xe-downloads.html)</li>
+  <li>각 개발PC 환경에 맞는 버전을 다운로드 받습니다. 저는 Window 64bit입니다.<br>[Oracle Database 21c Express Edition for Windows x64](https://download.oracle.com/otn-pub/otn_software/db-express/OracleXE213_Win64.zip)</li>
+</ul>
 
-## JDK 다운로드
-* (https://www.oracle.com/java/technologies/downloads/#java11-windows)
-* windows / x64 Installer(140.55 MB)
-![image](https://user-images.githubusercontent.com/111207627/184533238-993b463a-fa36-45e6-991e-40310e8e1945.png)
+### 2.2 JDK 다운로드
+<ul>**JDK를 다운 받습니다. 오라클 설치시에 필요해요. 이미 설치되어 있는 사람도 있을텐데. 그렇다면 Skip**<br>
+  <li>[JDK 다운로드](https://www.oracle.com/java/technologies/downloads/#java11-windows)</li>
+  <li>windows / x64 Installer(140.55 MB)</li>
+</ul>
 
-## developer 다운로드
-* https://www.oracle.com/database/sqldeveloper/technologies/download/
-* Windows 32-bit/64-bit / download(480MB)
+### 2.3 developer 다운로드
+<ul>**오라클 클라이언트로는 SQL developer를 사용하겠습니다. SQL Plus, Toad, Orange 등 가지고 계신 SW가 있다면 그걸 상요하면 됩니다.**<br>
+  <li>[SQL Developer 다운로드](https://www.oracle.com/database/sqldeveloper/technologies/download)</li>
+  <li>Windows 32-bit/64-bit</li>
+</ul>
 
-***
 # 1.3 Oracle 설치
 ## 다운받은 WINDOWS.X64_193000_db_home.zip 파일 압축 풀기
 ## WINDOWS.X64_193000_db_home/setup.exe 관리자 권한으로 실행하기
