@@ -37,10 +37,11 @@
 * OracleXE213_Win64\setup.exe를 "관리자 권한으로 실행"을 합니다.
 * 설치중 SYSTEM 계정의 비밀번호를 입력하게 되어 있어요. 비밀번호를 잘 기억해 두세요!
 * 설치하다 보면 다시 롤백을 하고 설치 오류를 발생시키는 경우가 있습니다.<br> 크게 3가지 문제가 있었어요.
-> setup.exe를 관리자 권한으로 실행해야 합니다.<br>
-> jdk가 설치되어 있지 않으면 먼저 설치를 해야 합니다.<br>
-> 윈도우즈의 로그인 사용자계정이 한글명인 경우는 영문명으로 계정을 생성하고 관리자 권한을 줍니다.<br>
-
+```
+* setup.exe를 관리자 권한으로 실행해야 합니다.<br>
+* jdk가 설치되어 있지 않으면 먼저 설치를 해야 합니다.<br>
+* 윈도우즈의 로그인 사용자계정이 한글명인 경우는 영문명으로 계정을 생성하고 관리자 권한을 줍니다.<br>
+```
 ### 3.3 SQL Developer 설치
 #### SQL Developer를 설치합니다.
 * 먼저 오라클이 잘 설치되었는지 먼저 확인해 봅니다.
@@ -53,7 +54,25 @@
 select 'X' from dual;
 ```
 ![image](https://user-images.githubusercontent.com/111207627/184586103-61a2d6f9-8009-4061-a6a0-01ccd77c80f6.png)
+* 오라클 설치가 정상적으로 되었다면 SQL Developer의 압축을 풀고 sqldeveloper.exe 실행합니다.
+* 설치가 완료되면 +를 클릭해서 데이터베이스 접속을 해 봅니다.
+![image](https://user-images.githubusercontent.com/111207627/184586452-9e64ab3a-6c0e-47eb-b2be-1c0b5ca5116d.png)
 
+```
+오라클을 여러번 설치하다 보면 포트 정도 등이 1521이 아닐 수 있어요.
+그럴땐 오라클 설치 폴더에 있는 tnsnames.ora 파일을 열어 봅니다.
+C:\app\user\product\21c\homes\OraDB21Home1\network\admin
+```
+```
+XE =
+  (DESCRIPTION =
+    (ADDRESS = (PROTOCOL = TCP)(HOST = DESKTOP-55HR556)(PORT = **1522**))
+    (CONNECT_DATA =
+      (SERVER = DEDICATED)
+      (SERVICE_NAME = XE)
+    )
+  )
+```
 
 
 
