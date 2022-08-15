@@ -18,7 +18,7 @@
 ### 2.2 JDK 다운로드
 <ul>**JDK를 다운 받습니다. 오라클 설치시에 필요해요. 이미 설치되어 있는 사람도 있을텐데. 그렇다면 Skip**<br>
   <li>[JDK 다운로드](https://www.oracle.com/java/technologies/downloads/#java11-windows)</li>
-  <li>windows / x64 Installer(140.55 MB)</li>
+  <li>windows / x64 Installer : jdk-11.0.16_windows-x64_bin.exe</li>
 </ul>
 
 ### 2.3 developer 다운로드
@@ -26,19 +26,39 @@
   <li>[SQL Developer 다운로드](https://www.oracle.com/database/sqldeveloper/technologies/download)</li>
   <li>Windows 32-bit/64-bit</li>
 </ul>
+---
 
-# 1.3 Oracle 설치
-## 다운받은 WINDOWS.X64_193000_db_home.zip 파일 압축 풀기
-## WINDOWS.X64_193000_db_home/setup.exe 관리자 권한으로 실행하기
-* setup.exe 마우스 오른클릭해서 **"관리자 권한으로 실행"**
-![image](https://user-images.githubusercontent.com/111207627/184563966-53ff81e1-94b3-4279-a4cd-623450c704d5.png)
-![image](https://user-images.githubusercontent.com/111207627/184563991-f33d08ca-018c-4d43-a1cb-245365546f31.png)
-![image](https://user-images.githubusercontent.com/111207627/184564125-c79cfda8-11f7-483e-bc25-3dad96c74544.png)
-![image](https://user-images.githubusercontent.com/111207627/184564210-10025cd2-66fc-4b91-a624-d816e1804f9d.png)
-![image](https://user-images.githubusercontent.com/111207627/184564261-c0136a69-3398-45dc-8cf2-8534a428ebeb.png)
-![image](https://user-images.githubusercontent.com/111207627/184564274-ddba3ac1-14e1-4a3c-b648-66468b68f84b.png)
-![image](https://user-images.githubusercontent.com/111207627/184564286-ef2e2857-f548-4404-aab9-406ae082285c.png)
-![image](https://user-images.githubusercontent.com/111207627/184564311-020a329e-c00b-41a9-b6ff-efb5d86a4678.png)
+# 3. 소프트웨어 설치
+### 3.1 JDK 설치
+<ul>**다운 받은 파일을 더블 클릭하여 JDK를 설치합니다.**<br>
+  <li>
+![image](https://user-images.githubusercontent.com/111207627/184583627-8354757e-7090-4c33-aa60-5ddae25a424b.png)
+</li>
+<li>Next~를 클릭하며 설치를 완료해 봅니다.</li>
+</ul>
+### 3.2 오라클 XE 설치
+<ul>**다운 받은 zip파일 압축을 풀어 주세요.**<br>
+  <li>OracleXE213_Win64\setup.exe를 "관리자 권한으로 실행"을 합니다.</li>
+  <li>설치중 SYSTEM 계정의 비밀번호를 입력하게 되어 있어요. 비밀번호를 잘 기억해 두세요!</li>
+  <li>설치하다 보면 다시 롤백을 하고 설치 오류를 발생시키는 경우가 있습니다.<br> 크게 3가지 문제가 있었어요.<br>
+      <ol>
+        <li>setup.exe를 관리자 권한으로 실행해야 합니다.</li>
+        <li>jdk가 설치되어 있지 않으면 먼저 설치를 해야합니다.</li>
+        <li>윈도우즈의 로그인 사용자계정이 한글명인 경우는 영문명으로 계정을 생성하고 관리자 권한을 줍니다.</li>
+      </ol>
+  </li>
+</ul>
+
+### 3.3 SQL Developer 설치
+<ul>**SQL Developer를 설치합니다.**<br>
+  <li>먼저 오라클이 잘 설치되었는지 먼저 확인해 봅니다.</li>
+  <li>Windows 검색창에 SQL PLUS를 입력해서 실행해 봐요.<br>
+![image](https://user-images.githubusercontent.com/111207627/184584342-57365521-97fc-4f13-83d9-a9890383808b.png)
+  </li>
+  <li></li>
+</ul>
+
+
 
 
 
