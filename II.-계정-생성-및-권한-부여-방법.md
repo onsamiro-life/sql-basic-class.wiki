@@ -30,3 +30,13 @@ GRANT RESOURCE, CONNECT, DBA   TO sqlgod;
 |RESOURCE|개체생성, 변경, 삭제할 수 있는 권한|
 |CONNECT|데이터베이스에 연결할 수 있는 권한|
 |DBA|관리자 권한|
+
+## 3. 테이블 스페이스 생성 및 지정
+#### 이 사용자가 사용할 저장공간 즉 테이블 스페이스를 지정합니다.
+```
+SELECT * FROM DBA_TABLESPACES; -- 전체 테이블 스페이스 조회
+
+ALTER USER sqlgod DEFAULT TABLESPACE users;
+          [유저명]                   [작업 테이블 스페이스]
+ALTER USER sqlgod TEMPORARY TABLESPACE temp;
+```
