@@ -3,8 +3,8 @@
 
 ---
 
-## 1. 오라클 사이트 계정생성
-#### 먼저 소프트웨어 다운로드 위한 오라클사이트 계정 생성합니다.
+## 1. 오라클 사이트 계정 생성
+#### 먼저 소프트웨어 다운로드 위한 오라클 사이트 계정 생성합니다.
 * [오라클 사이트](https://www.oracle.com/kr/index.html) 접속합니다.
 * 우측 상단에 "계정보기"를 클릭하여 계정을 만들고 생성된 계정으로 로그인합니다.
 
@@ -15,12 +15,12 @@
 * 각 개발PC 환경에 맞는 버전을 다운로드 받습니다. 저는 Window 64bit입니다.<br>[Oracle Database 21c Express Edition for Windows x64](https://download.oracle.com/otn-pub/otn_software/db-express/OracleXE213_Win64.zip)
 
 ### 2.2 JDK 다운로드
-#### JDK를 다운 받습니다. 오라클 설치시에 필요해요. 이미 설치되어 있는 사람도 있을텐데. 그렇다면 Skip
+#### JDK를 다운 받습니다. 오라클 설치 시에 필요해요. 이미 설치되어 있는 사람도 있을 텐데. 그렇다면 Skip
 * [JDK 다운로드](https://www.oracle.com/java/technologies/downloads/#java11-windows)
 * windows / x64 Installer : jdk-11.0.16_windows-x64_bin.exe
 
 ### 2.3 developer 다운로드
-#### 오라클 클라이언트로는 SQL developer를 사용하겠습니다. SQL Plus, Toad, Orange 등 가지고 계신 SW가 있다면 그걸 상요하면 됩니다.
+#### 오라클 클라이언트로는 SQL developer를 사용하겠습니다. SQL Plus, Toad, Orange 등 가지고 계신 SW가 있다면 그걸 사용하면 됩니다.
 * [SQL Developer 다운로드](https://www.oracle.com/database/sqldeveloper/technologies/download)
 * Windows 32-bit/64-bit
 
