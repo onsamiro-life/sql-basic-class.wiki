@@ -40,3 +40,9 @@ ALTER USER sqlgod DEFAULT TABLESPACE users;
           [유저명]                   [작업 테이블 스페이스]
 ALTER USER sqlgod TEMPORARY TABLESPACE temp;
 ```
+
+## 4. DB Connect
+#### 새로 생성된 계정으로 SQL Developer에서 연결을 해 봅시다.
+![image](https://user-images.githubusercontent.com/111207627/184622528-184f558a-a435-4878-97bb-c57298e81c39.png)<br>
+* 자! 그럼 이제 대략 준비가 된 것 같습니다.
+
