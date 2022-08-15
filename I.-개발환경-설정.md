@@ -49,9 +49,12 @@
 * SQL PLUS 프롬프트가 뜨면 사용자명과 앞서 오라클 설치시 입력했던 비밀번호를 입력해 봅니다.<br>
 ![image](https://user-images.githubusercontent.com/111207627/184584888-1516bb91-70a9-470a-8ac6-d80b5e520d6f.png)
 * 쿼리 한번 날려 봅시다. 
-'''
+```
 select 'X' from dual;
-'''
+```
+![image](https://user-images.githubusercontent.com/111207627/184586103-61a2d6f9-8009-4061-a6a0-01ccd77c80f6.png)
+
+
 
 
 
