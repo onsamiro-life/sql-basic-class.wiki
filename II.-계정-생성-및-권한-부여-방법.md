@@ -2,6 +2,18 @@ SYSTEM 계정으로 테스트가 가능하지만, 실습을 위한 새로운 계
 
 ## 1. 계정 생성
 ```
-CREATE USER <u>sqlgod</u> IDENTIFIED BY qwer1234
+CREATE USER sqlgod IDENTIFIED BY qwer1234;
+           [유저명]              [패스워드]
             
 ```
+* 오라클이 12C이후로는 계정 생성시 세션 설정을 변경하지 않으면 아래와 같은 오류가 발생합니다. 실행해 보세요(Ctrl + enter)
+```
+CREATE USER sqlgod IDENTIFIED BY qwer1234
+오류 보고 -
+ORA-65096: 공통 사용자 또는 롤 이름이 부적합합니다.
+```
+* 세션 설정을 변경해 줍니다.
+```
+ALTER SESSION SET "_ORACLE_SCRIPT"=true;
+```
+* 그리고 다시 계정 생성 스크립트를 실행합니다.
