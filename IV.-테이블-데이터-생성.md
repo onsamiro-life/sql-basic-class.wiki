@@ -1,11 +1,8 @@
 
 ## 1. 테이블 생성
 * 아래 스크립트를 복사하여 SQL Developer에서 실행하여 테이블을 생성한다.
+*** 고객/포인트/품목**
 ```
-----------------------------------------------------------------------------------------------------
--- 연습 테이블 생성
-----------------------------------------------------------------------------------------------------
-
 --------------------------------------------------
 -- 고객 테이블
 --------------------------------------------------
@@ -126,6 +123,24 @@ CREATE UNIQUE INDEX PK_TB_ITEM_INFO ON TB_ITEM_INFO (ITEM_CD);
 ALTER TABLE TB_ITEM_INFO ADD (CONSTRAINT PK_TB_ITEM_INFO PRIMARY KEY (ITEM_CD));
 
 --------------------------------------------------
+-- 포인트 정보 테이블 (연간정보, 프로시저로 등록/삭제)
+--------------------------------------------------
+
+CREATE TABLE TB_POINT_INFO
+(
+  YEAR             CHAR(4 BYTE)                 NOT NULL,   -- 연도
+  RANK             NUMBER(10)                   NOT NULL,   -- 순위
+  CUSTOMER_CD      CHAR(7 BYTE)                 NOT NULL,   -- 고객코드
+  POINT            NUMBER(10),                              -- 포인트
+  LAST_POINT_DT    CHAR(8 BYTE)                             -- 최종 포인트 적립일
+);
+CREATE UNIQUE INDEX PK_TB_POINT_INFO ON TB_POINT_INFO (YEAR, RANK);
+ALTER TABLE TB_POINT_INFO ADD (CONSTRAINT PK_TB_POINT_INFO PRIMARY KEY (YEAR, RANK));
+
+```
+*** 성적**
+```
+--------------------------------------------------
 -- 성적 테이블
 --------------------------------------------------
 
@@ -213,6 +228,9 @@ CREATE TABLE TB_CLASS_INFO
 CREATE UNIQUE INDEX PK_TB_CLASS_INFO ON TB_CLASS_INFO (CLASS_CD, CLASS_NM);
 ALTER TABLE TB_CLASS_INFO ADD (CONSTRAINT PK_TB_CLASS_INFO PRIMARY KEY (CLASS_CD, CLASS_NM));
 
+```
+*** 판매**
+```
 --------------------------------------------------
 -- 판매 테이블
 --------------------------------------------------
@@ -242,6 +260,9 @@ CREATE TABLE TB_SALES_09
 CREATE UNIQUE INDEX PK_TB_SALES_09 ON TB_SALES_09 (SEQ_NO);
 ALTER TABLE TB_SALES_09 ADD (CONSTRAINT PK_TB_SALES_09 PRIMARY KEY (SEQ_NO));
 
+```
+*** 열차**
+```
 --------------------------------------------------
 -- 열차시각표 테이블
 --------------------------------------------------
@@ -256,23 +277,6 @@ CREATE TABLE TB_TRAIN_TM
 );
 CREATE UNIQUE INDEX PK_TB_TRAIN_TM ON TB_TRAIN_TM (TRAIN_NO, RUN_ORDR);
 ALTER TABLE TB_TRAIN_TM ADD (CONSTRAINT PK_TB_TRAIN_TM PRIMARY KEY (TRAIN_NO, RUN_ORDR));
-
-
---------------------------------------------------
--- 포인트 정보 테이블 (연간정보, 프로시저로 등록/삭제)
---------------------------------------------------
-
-CREATE TABLE TB_POINT_INFO
-(
-  YEAR             CHAR(4 BYTE)                 NOT NULL,   -- 연도
-  RANK             NUMBER(10)                   NOT NULL,   -- 순위
-  CUSTOMER_CD      CHAR(7 BYTE)                 NOT NULL,   -- 고객코드
-  POINT            NUMBER(10),                              -- 포인트
-  LAST_POINT_DT    CHAR(8 BYTE)                             -- 최종 포인트 적립일
-);
-CREATE UNIQUE INDEX PK_TB_POINT_INFO ON TB_POINT_INFO (YEAR, RANK);
-ALTER TABLE TB_POINT_INFO ADD (CONSTRAINT PK_TB_POINT_INFO PRIMARY KEY (YEAR, RANK));
-
 ```
 
 ## 2. 데이터 생성
