@@ -9,16 +9,20 @@
 *  데이터(자료)는 문자, 숫자, 소리, 그림, 영상, 단어 등의 형태로 된 의미 단위이다.(출처 : [자료](https://ko.wikipedia.org/wiki/%EC%9E%90%EB%A3%8C))
 
 #### 1.3. 데이터의 구성
-|구성|설명|속성|
-|FIELD, ITEM, COLUMN|속성값을 부어한 데이터|validation을 담당하는 |
-|ROW, RECORD|||
-|TABLE|||
-||||
+
+|구성|설명|
+|---|---|
+|FIELD, ITEM, COLUMN, 속성(attribute)|사물의 성질, 특징 또는 본질적인 성질,의미적으로 분리되지 않는 최소 단위| 
+|ROW, RECORD|연관된 필드의 모음|
+|TABLE, Entity|연관된 레코드의 모음|
+|데이터베이스|업무나 시스템 단위로 연관된 테이블의 모음||
+
 ## 2. SQL(Structured Query Language)
 #### 2.1 SQL의 정의
 * 데이터베이스를 관리하고 조작하는 질의 언어이다.
 * 데이터베이스 조작이란? 데이터를 삽입(Create), 조회(Read), 갱신(Update), 삭제(Delete)하거나 사용자, 테이블, 인덱스 등을 CRUD하거나 등의 작업
 #### 2.2 SQL 명령의 종류
+
 |명령|설명|예|
 |---|---|---|
 |데이터 정의 언어(DDL,Data Defined Language)|테이블 구조를 정의한다.|CREATE, ALTER, DROP|
