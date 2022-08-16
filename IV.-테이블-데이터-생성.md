@@ -2,6 +2,8 @@
 ## 1. 테이블 생성
 * 아래 스크립트를 복사하여 SQL Developer에서 실행하여 테이블을 생성한다.
 *** 고객/포인트/품목**
+![image](https://user-images.githubusercontent.com/111207627/184787989-461dfb57-a2ae-4e66-a7f5-04e49034efd1.png)
+
 ```
 --------------------------------------------------
 -- 고객 테이블
@@ -123,6 +125,36 @@ CREATE UNIQUE INDEX PK_TB_ITEM_INFO ON TB_ITEM_INFO (ITEM_CD);
 ALTER TABLE TB_ITEM_INFO ADD (CONSTRAINT PK_TB_ITEM_INFO PRIMARY KEY (ITEM_CD));
 
 --------------------------------------------------
+-- 판매 테이블
+--------------------------------------------------
+
+CREATE TABLE TB_SALES
+(
+  SALES_DT         CHAR(8 BYTE)                 NOT NULL,   -- 등록일
+  SEQ_NO           NUMBER(5)                    NOT NULL,   -- 일련번호
+  PRODUCT_NM       VARCHAR2(20 BYTE),                       -- 상품명
+  PRICE            NUMBER(10),                              -- 단가(원)
+  SALES_COUNT      NUMBER(3)                                -- 판매개수
+);
+CREATE UNIQUE INDEX PK_TB_SALES ON TB_SALES (SALES_DT, SEQ_NO);
+ALTER TABLE TB_SALES ADD (CONSTRAINT PK_TB_SALES PRIMARY KEY (SALES_DT, SEQ_NO));
+
+--------------------------------------------------
+-- 9월 판매 테이블
+--------------------------------------------------
+
+CREATE TABLE TB_SALES_09
+(
+  SEQ_NO           NUMBER(10)                   NOT NULL,   -- 일련번호
+  PRODUCT_NM       VARCHAR2(20 BYTE),                       -- 상품명
+  CUSTOMER_CD      CHAR(7 BYTE),                            -- 고객코드
+  SALES_COUNT      NUMBER(3)                                -- 판매개수
+);
+CREATE UNIQUE INDEX PK_TB_SALES_09 ON TB_SALES_09 (SEQ_NO);
+ALTER TABLE TB_SALES_09 ADD (CONSTRAINT PK_TB_SALES_09 PRIMARY KEY (SEQ_NO));
+
+
+--------------------------------------------------
 -- 포인트 정보 테이블 (연간정보, 프로시저로 등록/삭제)
 --------------------------------------------------
 
@@ -139,6 +171,8 @@ ALTER TABLE TB_POINT_INFO ADD (CONSTRAINT PK_TB_POINT_INFO PRIMARY KEY (YEAR, RA
 
 ```
 *** 성적**
+![image](https://user-images.githubusercontent.com/111207627/184788047-bd11710c-246b-41df-ab32-e49539503df6.png)
+
 ```
 --------------------------------------------------
 -- 성적 테이블
@@ -229,39 +263,9 @@ CREATE UNIQUE INDEX PK_TB_CLASS_INFO ON TB_CLASS_INFO (CLASS_CD, CLASS_NM);
 ALTER TABLE TB_CLASS_INFO ADD (CONSTRAINT PK_TB_CLASS_INFO PRIMARY KEY (CLASS_CD, CLASS_NM));
 
 ```
-*** 판매**
-```
---------------------------------------------------
--- 판매 테이블
---------------------------------------------------
-
-CREATE TABLE TB_SALES
-(
-  SALES_DT         CHAR(8 BYTE)                 NOT NULL,   -- 등록일
-  SEQ_NO           NUMBER(5)                    NOT NULL,   -- 일련번호
-  PRODUCT_NM       VARCHAR2(20 BYTE),                       -- 상품명
-  PRICE            NUMBER(10),                              -- 단가(원)
-  SALES_COUNT      NUMBER(3)                                -- 판매개수
-);
-CREATE UNIQUE INDEX PK_TB_SALES ON TB_SALES (SALES_DT, SEQ_NO);
-ALTER TABLE TB_SALES ADD (CONSTRAINT PK_TB_SALES PRIMARY KEY (SALES_DT, SEQ_NO));
-
---------------------------------------------------
--- 9월 판매 테이블
---------------------------------------------------
-
-CREATE TABLE TB_SALES_09
-(
-  SEQ_NO           NUMBER(10)                   NOT NULL,   -- 일련번호
-  PRODUCT_NM       VARCHAR2(20 BYTE),                       -- 상품명
-  CUSTOMER_CD      CHAR(7 BYTE),                            -- 고객코드
-  SALES_COUNT      NUMBER(3)                                -- 판매개수
-);
-CREATE UNIQUE INDEX PK_TB_SALES_09 ON TB_SALES_09 (SEQ_NO);
-ALTER TABLE TB_SALES_09 ADD (CONSTRAINT PK_TB_SALES_09 PRIMARY KEY (SEQ_NO));
-
-```
 *** 열차**
+![image](https://user-images.githubusercontent.com/111207627/184788080-b3bd0fef-b37d-4c9f-b496-0d41edfed90a.png)
+
 ```
 --------------------------------------------------
 -- 열차시각표 테이블
