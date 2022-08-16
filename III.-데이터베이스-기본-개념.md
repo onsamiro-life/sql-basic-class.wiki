@@ -32,6 +32,11 @@
 * 종류
 - Oracle, Tibero, Informix, MS SQLServer, MySQL, MariaDB 등 다양
 
+#### 1.5 ERD(Entity Relationship Diagram)의 정의
+* 데이블 구조와 연관관계를 보여주는 도표
+![image](https://user-images.githubusercontent.com/111207627/184758932-0da7448a-b529-40db-b12f-9aae6d69082c.png)
+
+
 ## 2. SQL(Structured Query Language)
 #### 2.1 SQL의 정의
 * 데이터베이스를 관리하고 조작하는 질의 언어이다.
