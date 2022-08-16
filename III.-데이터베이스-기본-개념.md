@@ -8,14 +8,29 @@
 #### 1.2. 데이터의 정의
 *  데이터(자료)는 문자, 숫자, 소리, 그림, 영상, 단어 등의 형태로 된 의미 단위이다.(출처 : [자료](https://ko.wikipedia.org/wiki/%EC%9E%90%EB%A3%8C))
 
-#### 1.3. 데이터의 구성
+* 1.3. 데이터의 구성
 
 |구성|설명|
 |---|---|
 |FIELD, ITEM, COLUMN, 속성(attribute)|사물의 성질, 특징 또는 본질적인 성질,의미적으로 분리되지 않는 최소 단위| 
 |ROW, RECORD|연관된 필드의 모음|
 |TABLE, Entity|연관된 레코드의 모음|
-|데이터베이스|업무나 시스템 단위로 연관된 테이블의 모음||
+
+![image](https://user-images.githubusercontent.com/111207627/184758359-f6a316b6-9fa7-4d4c-ad3a-e05a8f42db8e.png)
+
+#### 1.3 데이터베이스(Database)의 정의
+* 연관된 테이블의 모음
+* 여러 사람이 공유하고 사용할 목적으로 관리되는 정보들의 집합
+
+#### 1.4 DBMS(Database Management System)의 정의
+* 데이터베이스를 조작하는 소프트웨어
+* 역할
+- 데이터베이스를 관리하여 응용프로그램들이 데이터베이스를 공유하여 사용할 수 있는 환경을 제공
+- 데이터베이스를 검색, 저장하는 기능 제공
+- 응용 프로그램들이 데이터베이스에 접근할 수 있는 인터페이스 제공
+- 복구기능과 보안성 기능 제공
+* 종류
+- Oracle, Tibero, Informix, MS SQLServer, MySQL, MariaDB 등 다양
 
 ## 2. SQL(Structured Query Language)
 #### 2.1 SQL의 정의
