@@ -1,9 +1,7 @@
 
 ## 1. 테이블 생성
 * 아래 스크립트를 복사하여 SQL Developer에서 실행하여 테이블을 생성한다.
-#### 고객/포인트/품목**<br>
-![image](https://user-images.githubusercontent.com/111207627/184787989-461dfb57-a2ae-4e66-a7f5-04e49034efd1.png)
-
+#### 고객/포인트/품목
 ```
 --------------------------------------------------
 -- 고객 테이블
@@ -170,9 +168,7 @@ CREATE UNIQUE INDEX PK_TB_POINT_INFO ON TB_POINT_INFO (YEAR, RANK);
 ALTER TABLE TB_POINT_INFO ADD (CONSTRAINT PK_TB_POINT_INFO PRIMARY KEY (YEAR, RANK));
 
 ```
-#### 성적**<br>
-![image](https://user-images.githubusercontent.com/111207627/184788047-bd11710c-246b-41df-ab32-e49539503df6.png)
-
+#### 성적
 ```
 --------------------------------------------------
 -- 성적 테이블
@@ -263,8 +259,7 @@ CREATE UNIQUE INDEX PK_TB_CLASS_INFO ON TB_CLASS_INFO (CLASS_CD, CLASS_NM);
 ALTER TABLE TB_CLASS_INFO ADD (CONSTRAINT PK_TB_CLASS_INFO PRIMARY KEY (CLASS_CD, CLASS_NM));
 
 ```
-#### 열차**<br>
-![image](https://user-images.githubusercontent.com/111207627/184788080-b3bd0fef-b37d-4c9f-b496-0d41edfed90a.png)
+#### 열차
 
 ```
 --------------------------------------------------
@@ -485,3 +480,13 @@ INSERT INTO TB_TRAIN_TM VALUES ('106',3,'서울','112800', '112800');
 COMMIT;
 
 ```
+
+## 3. ERD
+#### 고객/포인트/품목<br>
+![image](https://user-images.githubusercontent.com/111207627/184787989-461dfb57-a2ae-4e66-a7f5-04e49034efd1.png)
+
+#### 성적<br>
+![image](https://user-images.githubusercontent.com/111207627/184788047-bd11710c-246b-41df-ab32-e49539503df6.png)
+
+#### 열차<br>
+![image](https://user-images.githubusercontent.com/111207627/184788080-b3bd0fef-b37d-4c9f-b496-0d41edfed90a.png)
