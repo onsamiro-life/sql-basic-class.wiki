@@ -2,7 +2,7 @@
   DDL 명령어를 사용하려면 주요 데이터 형식을 이해할 필요가 있습니다.
 
 ## 1. 주요 데이터 형식
-#### 문자형 데이터 타입
+#### 1.1 문자형 데이터 타입
 
 |데이터타입|설명|예|
 |---|---|---|
@@ -10,20 +10,20 @@
 |VARCHAR2(n)| 가변길이 문자 / 최대 4000BYTE / 디폴트 값은 1byte |NAME VARCHAR2(10) |
 |CLOB|대용량 텍스트 데이터 타입(최대 4Gbyte)|
 
-#### 숫자형 데이터 타입
+#### 1.2 숫자형 데이터 타입
 
 |데이터 타입|설명|예|
 |---|---|---|
 |NUMBER(P,S)|가변숫자 / P (1 ~ 38, 디폴트 : 38) / S (-84 ~ 127, 디폴트 값 : 0)  / 최대 22byte|AMT NUMBER(12, 2)|
 
-#### 날짜 데이터 타입
+#### 1.3 날짜 데이터 타입
 
 |데이터 타입|설명|예|
 |---|---|---|
 |DATE|BC 4712년 1월 1일부터 9999년 12월 31일, 연, 월, 일, 시, 분, 초 까지 입력 가능|BIRTHDAY DATE()|
 |TIMESTAMP|연도, 월, 일, 시, 분, 초 + 밀리초까지 입력가능|CREATE_DT TIMESTAMP()|
 
-#### LOB 데이터 타입
+#### 1.4 LOB 데이터 타입
 
 |데이터 타입|설명|예|
 |---|---|---|
@@ -31,7 +31,7 @@
 |BLOB |이진형 대용량 객체|PICTURE BLOB|
 
 ## 2. DDL 명령어
-#### CREATE TABLE : 테이블 생성
+#### 2.1 CREATE TABLE : 테이블 생성
 ```
 --------------------------------------------------
 -- 고객 테이블
@@ -53,7 +53,7 @@ CREATE TABLE TB_CUSTOMER
 |CHECK|입력할 수 이쓴 값의 범위등을 제한  EX) GENDER 'F'OR 'M'|
 |FOREIGN KEY(외래키)|관계형 데이터베이스에서 테이블간의 관계를 정의하기 위해 기본키를 다른 테이블의 외래키로 복사하는 경우|
 
-#### ALTER TABLE : 테이블 수정
+#### 2.2 ALTER TABLE : 테이블 수정
 ```
 ALTER TABLE TB_CUSTOMER ADD (CONSTRAINT PK_TB_CUSTOMER PRIMARY KEY (CUSTOMER_CD));
 ALTER TABLE 테이블명 ADD 추가할 칼럼명 데이터유형;
@@ -63,18 +63,18 @@ ALTER TABLE 테이블명 RENAME COLUMN 변경해야할 칼럼명 TO 새로운 �
 ALTER TABLE 테이블명 DROP CONSTRAINT 삭제할 제약조건명
 ```
 
-#### RENAME TABLE : 테이블명 변경
+#### 2.3 RENAME TABLE : 테이블명 변경
 ```
 RENAME 변경전 테이블 명 TO 변경후 테이블명
 ```
 
-#### DROP TABLE : 테이블 삭제
+#### 2.4 DROP TABLE : 테이블 삭제
 ```
 DROP TABLE 테이블명 [CASCADE CONSTRIAINT]
 ```
 * CASCADE CONSTRAINT옵션은 해당 테이블과 관계가 있었던 참조되는 제약조건에 대해서도 삭제한다는 의미
 
-#### TRUNCCATE TABLE : 테이블 데이터 삭제
+#### 2.5TRUNCCATE TABLE : 테이블 데이터 삭제
 ```
 TRUNCATE TABLE 테이블명;
 ```
