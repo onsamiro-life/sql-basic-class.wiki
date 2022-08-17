@@ -41,18 +41,41 @@ CREATE TABLE TB_CUSTOMER
 (
   CUSTOMER_CD      CHAR(7 BYTE)                 NOT NULL,   -- 고객코드
   CUSTOMER_NM      VARCHAR2(10 BYTE)            NOT NULL,   -- 고객명
-  MW_FLG           CHAR(1 BYTE)                 NOT NULL,   -- 성별구분
-  BIRTH_DAY        CHAR(8 BYTE)                 NOT NULL,   -- 생일
-  PHONE_NUMBER     VARCHAR2(16 BYTE),                       -- 전화번호
-  EMAIL            VARCHAR2(30 BYTE),                       -- EMAIL
-  TOTAL_POINT      NUMBER(10),                              -- 누적포인트
-  REG_DTTM         CHAR(14 BYTE)                            -- 등록일
 );
 ```
+* 제약조건(CONSTRAINT)
+
+|구분|설명|
+|---|---|
+|PRIMARY KEY(기본키)|테이블 저장시 각 행을 고유하게 삭별하기 위한 기본키(중복 불가)(NULL 입력불가)|
+|UNIQUE KEY(고유키)|테이블에 저장된 행 데이터를 고유하게 식별하기 위한 고유키(NULL은 중복 허용)|
+|NOT NULL|NULL값 입력 금지|
+|CHECK|입력할 수 이쓴 값의 범위등을 제한  EX) GENDER 'F'OR 'M'|
+|FOREIGN KEY(외래키)|관계형 데이터베이스에서 테이블간의 관계를 정의하기 위해 기본키를 다른 테이블의 외래키로 복사하는 경우|
+
 #### ALTER TABLE : 테이블 수정
 ```
-CREATE UNIQUE INDEX PK_TB_CUSTOMER ON TB_CUSTOMER (CUSTOMER_CD);
 ALTER TABLE TB_CUSTOMER ADD (CONSTRAINT PK_TB_CUSTOMER PRIMARY KEY (CUSTOMER_CD));
+ALTER TABLE 테이블명 ADD 추가할 칼럼명 데이터유형;
+ALTER TABLE 테이블명 DROP COLUNM 삭제할 칼럼명; 
+ALTER TABLE 테이블명 MODITY(대상칼럼명 데이터유형); 
+ALTER TABLE 테이블명 RENAME COLUMN 변경해야할 칼럼명 TO 새로운 칼럼명; 
+ALTER TABLE 테이블명 DROP CONSTRAINT 삭제할 제약조건명
 ```
+
+#### RENAME TABLE : 테이블명 변경
+```
+RENAME 변경전 테이블 명 TO 변경후 테이블명
+```
+
 #### DROP TABLE : 테이블 삭제
+```
+DROP TABLE 테이블명 [CASCADE CONSTRIAINT]
+```
+* CASCADE CONSTRAINT옵션은 해당 테이블과 관계가 있었던 참조되는 제약조건에 대해서도 삭제한다는 의미
+
 #### TRUNCCATE TABLE : 테이블 데이터 삭제
+```
+TRUNCATE TABLE 테이블명;
+```
+* 테이블의 데이터를 삭제하고, 저장 공간을 재사용 가능하도록 해제
