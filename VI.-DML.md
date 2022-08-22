@@ -65,3 +65,13 @@ SELECT *                       -- '*'는 TB_POINT의 모든 칼럼
 INSERT INTO TB_POINT VALUES ('2017042',5,'세탁기 포인트 적립',50000,'20201221160803');
 ```
 ![image](https://user-images.githubusercontent.com/111207627/185940583-e7dc0161-dec5-4416-8400-0bf33281990b.png)
+
+## 4. 삭제(DELETE)
+#### 3.1 DELETE 문의 문장 구조
+|DELETE 문|필수|설명|
+|---|---|---|
+|DELETE FROM|필수|삭제이 되는 ENTITY|
+|(칼럼명)|옵션|갱신할 칼럼과 갱신데이터 쌍으로 모든 칼럼이 대상인 경우 생략가능 |
+|VALUES|필수|(칼럼명)에 대응되는 데이터를 기술|
+
+#### 3.2 예시
