@@ -74,7 +74,7 @@ DROP TABLE 테이블명 [CASCADE CONSTRIAINT]
 ```
 * CASCADE CONSTRAINT옵션은 해당 테이블과 관계가 있었던 참조되는 제약조건에 대해서도 삭제한다는 의미
 
-#### 2.5TRUNCCATE TABLE : 테이블 데이터 삭제
+#### 2.5 TRUNCCATE TABLE : 테이블 데이터 삭제
 ```
 TRUNCATE TABLE 테이블명;
 ```
