@@ -47,10 +47,10 @@ CREATE TABLE TB_CUSTOMER
 
 |구분|설명|
 |---|---|
-|PRIMARY KEY(기본키)|테이블 저장시 각 행을 고유하게 삭별하기 위한 기본키(중복 불가)(NULL 입력불가)|
+|PRIMARY KEY(기본키)|테이블 저장시 각 행을 고유하게 식별하기 위한 기본키(중복 불가)(NULL 입력불가)|
 |UNIQUE KEY(고유키)|테이블에 저장된 행 데이터를 고유하게 식별하기 위한 고유키(NULL은 중복 허용)|
 |NOT NULL|NULL값 입력 금지|
-|CHECK|입력할 수 이쓴 값의 범위등을 제한  EX) GENDER 'F'OR 'M'|
+|CHECK|입력할 수 있는 값의 범위등을 제한  EX) GENDER 'F'OR 'M'|
 |FOREIGN KEY(외래키)|관계형 데이터베이스에서 테이블간의 관계를 정의하기 위해 기본키를 다른 테이블의 외래키로 복사하는 경우|
 
 #### 2.2 ALTER TABLE : 테이블 수정
