@@ -40,7 +40,7 @@
 CREATE TABLE TB_CUSTOMER
 (
   CUSTOMER_CD      CHAR(7 BYTE)                 NOT NULL,   -- 고객코드
-  CUSTOMER_NM      VARCHAR2(10 BYTE)            NOT NULL,   -- 고객명
+  CUSTOMER_NM      VARCHAR2(10 BYTE)            NOT NULL    -- 고객명
 );
 ```
 * 제약조건(CONSTRAINT)
