@@ -33,15 +33,3 @@
 GRANT CREATE TABLE TO sqlgod;    --sqlgod 사용자에게 테이블 생성권한 부여
 REVOKE CREATE TABLE FROM sqlgod; --sqlgod 사용자에게 테이블 생성권한 제거
 ```
-
-<html>
-<body>
-<!--StartFragment-->
-
-데이터 제어 언어(DCL, Data Control Language) | 데이터베이스를 관리한다. | GRANT, REVOKE
--- | -- | --
-트랜잭션 제어 언어(TCL, Transaction Control Language) | 트랜잭션을 관리한다. | COMMIT, ROLLBACK
-
-<!--EndFragment-->
-</body>
-</html>
