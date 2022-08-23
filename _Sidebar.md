@@ -8,16 +8,13 @@
     <li><a href="https://github.com/onsamiro-life/sql-basic/wiki/VI.-DML">DML</li>
     <li><a href="https://github.com/onsamiro-life/sql-basic/wiki/VII.-TCL,-DCL">TCL, DCL</li>
 </ul>
-<h1><img src="https://user-images.githubusercontent.com/111207627/186041970-09ab74af-1300-44bf-b010-749991804d0f.png">SQL 실습준비</h1>
+<h1><img src="https://user-images.githubusercontent.com/111207627/186042332-25387a61-a85c-4f0c-81ab-2af09e5be5e4.png">SQL 실습준비</h1>
 <ul>
     <li><a href="https://github.com/onsamiro-life/sql-basic/wiki/IV.-%EC%8B%A4%EC%8A%B5%EC%9A%A9-%ED%85%8C%EC%9D%B4%EB%B8%94-%EB%B0%8F-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%83%9D%EC%84%B1">실습용 테이블 및 데이터</li>
 </ul>
-<h1><img src="https://user-images.githubusercontent.com/111207627/186041970-09ab74af-1300-44bf-b010-749991804d0f.png">SQL 명령어</h1>
+<h1><img src="https://user-images.githubusercontent.com/111207627/186042332-25387a61-a85c-4f0c-81ab-2af09e5be5e4.png">SQL 명령어</h1>
 <ul>
    <li><a href=""></li>
    <li><a href=""></li>
    <li><a href=""></li>
 </ul>
-
-
-https://user-images.githubusercontent.com/111207627/186041970-09ab74af-1300-44bf-b010-749991804d0f.png
