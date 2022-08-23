@@ -54,7 +54,7 @@ CREATE TABLE TB_CUSTOMER
 |FOREIGN KEY(외래키)|관계형 데이터베이스에서 테이블간의 관계를 정의하기 위해 기본키를 다른 테이블의 외래키로 복사하는 경우|
 
 #### 2.2 ALTER TABLE : 테이블 수정
-```
+```sql
 ALTER TABLE TB_CUSTOMER ADD (CONSTRAINT PK_TB_CUSTOMER PRIMARY KEY (CUSTOMER_CD));
 ALTER TABLE 테이블명 ADD 추가할 칼럼명 데이터유형;
 ALTER TABLE 테이블명 DROP COLUNM 삭제할 칼럼명; 
@@ -64,18 +64,18 @@ ALTER TABLE 테이블명 DROP CONSTRAINT 삭제할 제약조건명
 ```
 
 #### 2.3 RENAME TABLE : 테이블명 변경
-```
+```sql
 RENAME 변경전 테이블 명 TO 변경후 테이블명
 ```
 
 #### 2.4 DROP TABLE : 테이블 삭제
-```
+```sql
 DROP TABLE 테이블명 [CASCADE CONSTRIAINT]
 ```
 * CASCADE CONSTRAINT옵션은 해당 테이블과 관계가 있었던 참조되는 제약조건에 대해서도 삭제한다는 의미
 
 #### 2.5 TRUNCCATE TABLE : 테이블 데이터 삭제
-```
+```sql
 TRUNCATE TABLE 테이블명;
 ```
 * 테이블의 데이터를 삭제하고, 저장 공간을 재사용 가능하도록 해제
