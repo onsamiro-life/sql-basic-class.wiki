@@ -12,6 +12,8 @@
 |HAVING|옵션|4|GROUP BY 절의에 대한 추출 조건|
 |ORDER BY|옵션|6|추출된 칼럼에서 정렬 처리|
 
+* '*'는 Wildcard라고 함.
+
 #### 1.2 예시
 ```
 SELECT CUSTOMER_CD                -- 고객코드
