@@ -1,4 +1,4 @@
-<h1><img src="https://user-images.githubusercontent.com/111207627/186042240-7517c600-02bb-4162-bfe3-c9f18a5c520f.png">데이터베이스 Overview</h1>
+<h1><img src="https://user-images.githubusercontent.com/111207627/186042332-25387a61-a85c-4f0c-81ab-2af09e5be5e4.png">데이터베이스 Overview</h1>
 <ul>
     <li><a href="https://github.com/onsamiro-life/sql-basic/wiki/I.-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95">
 개발환경설정</li>
