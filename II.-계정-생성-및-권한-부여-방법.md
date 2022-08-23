@@ -3,26 +3,26 @@
 
 ## 1. 계정 생성
 #### 유저명은 sqlgod로, 패스워드는 qwer1234로 해서 유저를 생성합니다.
-```
+```sql
 CREATE USER sqlgod IDENTIFIED BY qwer1234;
            [유저명]              [패스워드]
             
 ```
 * 오라클이 12C이후로는 계정 생성시 세션 설정을 변경하지 않으면 아래와 같은 오류가 발생합니다. 실행해 보세요(Ctrl + enter)
-```
+```sql
 CREATE USER sqlgod IDENTIFIED BY qwer1234
 오류 보고 -
 ORA-65096: 공통 사용자 또는 롤 이름이 부적합합니다.
 ```
 * 세션 설정을 변경해 줍니다.
-```
+```sql
 ALTER SESSION SET "_ORACLE_SCRIPT"=true;
 ```
 * 그리고 다시 계정 생성 스크립트를 실행합니다.
 
 ## 2. 권한부여
 #### 우리는 방금 생성한 사용자에게 관리자 권한을 줄꺼에요.
-```
+```sql
 GRANT RESOURCE, CONNECT, DBA   TO sqlgod;
       [Option]  [Option] [Option] [유저명)
 ```
@@ -35,7 +35,7 @@ GRANT RESOURCE, CONNECT, DBA   TO sqlgod;
 
 ## 3. 테이블 스페이스 생성 및 지정
 #### 이 사용자가 사용할 저장공간 즉 테이블 스페이스를 지정합니다.
-```
+```sql
 SELECT * FROM DBA_TABLESPACES; -- 전체 테이블 스페이스 조회
 
 ALTER USER sqlgod DEFAULT TABLESPACE users;
