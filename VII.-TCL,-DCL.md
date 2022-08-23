@@ -29,7 +29,7 @@
 |GRANT|권한 부여|GRANT [부여할 권한] TO [권한 부여 받을 사용자]|
 |REVOKE|권한의 회수|GRANT [회수할 권한] FROM [권한 부여 받을 사용자]|
 
-```
+```sql
 GRANT CREATE TABLE TO sqlgod;    --sqlgod 사용자에게 테이블 생성권한 부여
 REVOKE CREATE TABLE FROM sqlgod; --sqlgod 사용자에게 테이블 생성권한 제거
 ```
