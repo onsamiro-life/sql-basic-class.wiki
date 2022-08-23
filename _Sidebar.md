@@ -12,9 +12,27 @@
 <ul>
     <li><a href="https://github.com/onsamiro-life/sql-basic/wiki/IV.-%EC%8B%A4%EC%8A%B5%EC%9A%A9-%ED%85%8C%EC%9D%B4%EB%B8%94-%EB%B0%8F-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%83%9D%EC%84%B1">실습용 테이블 및 데이터</li>
 </ul>
-<h1><img src="https://user-images.githubusercontent.com/111207627/186042332-25387a61-a85c-4f0c-81ab-2af09e5be5e4.png">SQL 명령어</h1>
+<h1><img src="https://user-images.githubusercontent.com/111207627/186042332-25387a61-a85c-4f0c-81ab-2af09e5be5e4.png">SQL 명령어 및 함수</h1>
 <ul>
-   <li><a href=""></li>
-   <li><a href=""></li>
-   <li><a href=""></li>
+   <li><a href="https://github.com/onsamiro-life/sql-basic/wiki/Z1.-%EA%B8%B0%EB%B3%B8%EB%AA%85%EB%A0%B9%EC%96%B4">기본 명령어</li>
+   <li><a href="https://github.com/onsamiro-life/sql-basic/wiki/Z2.-%EC%A7%91%ED%95%A9-%EB%AA%85%EB%A0%B9%EC%96%B4">집합 명령어</li>
+   <li><a href="https://github.com/onsamiro-life/sql-basic/wiki/Z3.-%EB%82%A0%EC%A7%9C-%EA%B4%80%EB%A0%A8-%ED%95%A8%EC%88%98">날짜 관련 함수</li>
+   <li><a href="https://github.com/onsamiro-life/sql-basic/wiki/Z4.-%EB%AC%B8%EC%9E%90%EC%97%B4-%EA%B4%80%EB%A0%A8-%ED%95%A8%EC%88%98">문자열 관련 함수</li>
+   <li><a href="https://github.com/onsamiro-life/sql-basic/wiki/Z5.-%ED%98%95-%EB%B3%80%ED%99%98-%ED%95%A8%EC%88%98">형 변환 함수</li>
+   <li><a href="https://github.com/onsamiro-life/sql-basic/wiki/Z7.-%EB%B9%84%EA%B5%90-%ED%95%A8%EC%88%98">비교 함수</li>
+   <li><a href="https://github.com/onsamiro-life/sql-basic/wiki/Z6.-%EA%B7%B8%EB%A3%B9-%ED%95%A8%EC%88%98">그룹 함수</li>
+   <li><a href="https://github.com/onsamiro-life/sql-basic/wiki/Z8.-%EC%9C%88%EB%8F%84%EC%9A%B0-%ED%95%A8%EC%88%98">윈도우 함수</li>
 </ul>
+<h1><img src="https://user-images.githubusercontent.com/111207627/186042332-25387a61-a85c-4f0c-81ab-2af09e5be5e4.png">Join</h1>
+<ul>
+   <li><a href="">서브 쿼리</li>
+</ul>
+
+
+
+
+
+
+
+
+
