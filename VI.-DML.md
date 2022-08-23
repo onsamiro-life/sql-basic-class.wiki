@@ -15,7 +15,7 @@
 * '*'는 Wildcard라고 함.
 
 #### 1.2 예시
-```
+```sql
 SELECT CUSTOMER_CD                -- 고객코드
      , SUM(POINT) AS TOT_POINT    -- 포인트 총합
   FROM TB_POINT                   -- 포인트 테이블
@@ -36,7 +36,7 @@ ORDER BY SUM(POINT)               -- 포인트 총합 순으로 정렬해서 출
 |WHERE|옵션|갱신 대상의 조건|
 
 #### 2.2 예시
-```
+```sql
 SELECT BIRTH_DAY               -- 조회된 생일 19810603, 성별 M
      , MW_FLG     
   FROM TB_CUSTOMER 
@@ -60,7 +60,7 @@ COMMIT;                        -- 변동사항 적용
 |VALUES|필수|(칼럼명)에 대응되는 데이터를 기술|
 
 #### 3.2 예시
-```
+```sql
 -- 고객코드 2017042의 포인트는 총 4건 존재했고, INSERT 후 5건이 됨.
 SELECT *                       -- '*'는 TB_POINT의 모든 칼럼 
   FROM TB_POINT
@@ -81,7 +81,7 @@ COMMIT;                        -- 변동사항 적용
 |VALUES|필수|(칼럼명)에 대응되는 데이터를 기술|
 
 #### 4.2 예시
-```
+```sql
 -- 고객코드 2017042의 포인트는 총 5건 존재했고, DELETE 후 4건이 됨.
 SELECT *                       -- '*'는 TB_POINT의 모든 칼럼 
   FROM TB_POINT
