@@ -50,8 +50,8 @@
 |데이터 제어 언어(DCL, Data Control Language)|데이터베이스를 관리한다.|GRANT, REVOKE|
 |트랜잭션 제어 언어(TCL, Transaction Control Language)|트랜잭션을 관리한다.|COMMIT, ROLLBACK|
 
-```
-* 고객테이블에서 남성인 고객명을 조회하시오
+```sql
+-- 고객테이블에서 남성인 고객명을 조회하시오
 SELECT CUSTOMER_NM  --고객명
   FROM TB_CUSTOMER  --고객
  WHERE MV_FLG='M';  --남성
