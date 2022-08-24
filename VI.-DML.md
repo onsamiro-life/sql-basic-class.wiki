@@ -1,6 +1,8 @@
 * DML(DATA DEFINITION LANGUAGE) 이란? 데이터베이스에 들어있는 데이터를 조회하거나, 삽입, 삭제, 수정 등 데이터에 변형을 가하는 종류의 명령어를 의미합니다.
 
 ## 1. 조회(SELECT)
+* 조건에 맞는 데이터를 조회하는 구문
+
 #### 1.1 SELECT 문의 문장 구조
 
 |SELECT 문|필수|실행순서|설명|
@@ -28,6 +30,8 @@ ORDER BY SUM(POINT)               -- 포인트 총합 순으로 정렬해서 출
 
 
 ## 2. 갱신(UPDATE)
+* 조건에 맞는 데이터를 입력한 값으로 갱신하는 구문
+
 #### 2.1 UPDATE 문의 문장 구조
 |UPDATE 문|필수|설명|
 |---|---|---|
@@ -52,6 +56,8 @@ COMMIT;                        -- 변동사항 적용
 ![image](https://user-images.githubusercontent.com/111207627/185938304-f6e0a1c2-b99e-4a77-b1c3-ddf4409bd036.png)
 
 ## 3. 추가(INSERT)
+* 테이블에 데이터를 입력(추가)하는 구문
+
 #### 3.1 INSERT 문의 문장 구조
 |INSERT 문|필수|설명|
 |---|---|---|
@@ -73,6 +79,8 @@ COMMIT;                        -- 변동사항 적용
 
 
 ## 4. 삭제(DELETE)
+* 조건에 맞는 데이터를 삭제하는 구문
+
 #### 4.1 DELETE 문의 문장 구조
 |DELETE 문|필수|설명|
 |---|---|---|
@@ -94,3 +102,49 @@ DELETE FROM TB_POINT
 COMMIT;                       -- 변동사항 반영
 ```
 ![image](https://user-images.githubusercontent.com/111207627/185943813-74727d65-b052-4eba-a177-9f9ec3a1b791.png)
+
+## 5. MERGE
+* 조건에 따라 지정한 테이블의 데이터를 입력하거나 데이터를 수정하는 구문
+
+#### 5.1 MERGE 문의 문장 구조
+|MERGE 문|필수|설명|
+|---|---|---|
+|MERGE INTO 입력/수정할 테이블명 |필수|데이터가 반영될 결과 테이블명 기술|
+|USING (테이블명, 뷰, 서브쿼리)|필수|조건식으로 조회될 테이블명 기술|
+|ON 조건식|필수|조건|
+|WHEN MATCHED THEN UPDATE~|필수|조건이 일치할 경우, UPDATE문 실행|
+|WHEN NOT MATCHED THEN INSERT~|필수|조건이 일치할 경우, INSERT문 실행|
+
+#### 5.2 예시
+```sql
+--TB_ADD_CUSTOMER의 데이터를 TB_CUSTOMER에 병합
+--0. 데이터 현황 미리 확인
+SELECT * FROM TB_CUSTOMER;     --9건
+SELECT * FROM TB_ADD_CUSTOMER; --2건 
+
+SELECT A.CUSTOMER_CD, B.CUSTOMER_CD
+  FROM TB_ADD_CUSTOMER A
+     , TB_CUSTOMER     B
+ WHERE A.CUSTOMER_CD = B.CUSTOMER_CD(+)
+ ;
+--1. 
+MERGE INTO TB_CUSTOMER CU                     -- 반영될 결과 테이블
+     USING TB_ADD_CUSTOMER NC                 -- 반영할 데이터 조회테이블
+        ON (CU.CUSTOMER_CD = NC.CUSTOMER_CD)  -- 대상조건
+      WHEN MATCHED THEN
+           UPDATE SET CU.CUSTOMER_NM = NC.CUSTOMER_NM
+                    , CU.MW_FLG      = NC.MW_FLG
+                    , CU.BIRTH_DAY   = NC.BIRTH_DAY
+                    , CU.PHONE_NUMBER= NC.PHONE_NUMBER
+      WHEN NOT MATCHED THEN     
+           INSERT (CU.CUSTOMER_CD, CU.CUSTOMER_NM, CU.MW_FLG
+                 , CU.BIRTH_DAY, CU.PHONE_NUMBER, CU.EMAIL
+                 , CU.TOTAL_POINT, CU.REG_DTTM)
+           VALUES (NC.CUSTOMER_CD, NC.CUSTOMER_NM, NC.MW_FLG
+                 , NC.BIRTH_DAY, NC.PHONE_NUMBER
+                 , '', 0, '20220824101010');
+
+
+COMMIT;                       -- 변동사항 반영
+```
+![image](https://user-images.githubusercontent.com/111207627/186287680-ddd21195-f920-4140-8344-4f2d355e25b2.png)
