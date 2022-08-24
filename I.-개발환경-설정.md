@@ -43,7 +43,7 @@
 ```
 * 오라클이 잘 설치되었는지 먼저 확인해 봅니다.
 * Windows 검색창에 SQL PLUS를 입력해서 실행해 봐요.<br>
-![image](https://user-images.githubusercontent.com/111207627/184584342-57365521-97fc-4f13-83d9-a9890383808b.png)
+![image](https://user-images.githubusercontent.com/111207627/186466958-b91656c0-0735-4364-8701-b276ca9cd73d.png)
 * SQL PLUS 프롬프트가 뜨면 사용자명과 앞서 오라클 설치시 입력했던 비밀번호를 입력해 봅니다.<br>
 ![image](https://user-images.githubusercontent.com/111207627/184584888-1516bb91-70a9-470a-8ac6-d80b5e520d6f.png)
 * 쿼리 한번 날려 봅시다. 
