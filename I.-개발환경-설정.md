@@ -66,21 +66,27 @@ select 'X' from dual;
 ![image](https://user-images.githubusercontent.com/111207627/184586452-9e64ab3a-6c0e-47eb-b2be-1c0b5ca5116d.png)
 
 ```
-오라클을 여러번 설치하다 보면 포트 정도 등이 1521이 아닐 수 있어요.
-그럴땐 오라클 설치 폴더에 있는 tnsnames.ora 파일을 열어 봅니다.
-C:\app\user\product\21c\homes\OraDB21Home1\network\admin
+오라클을 여러번 설치하다 보면 포트정보가 1521이 아닐 수 있어요.
+그럴 땐 오라클 설치 폴더에 있는 tnsnames.ora에서 포트번호를 확인해 보세요.
+C:\app\[user]\product\21c\homes\OraDB21Home1\network\admin
 ```
 ```
 * tnsnames.ora 중 발췌
 XE =
   (DESCRIPTION =
-    (ADDRESS = (PROTOCOL = TCP)(HOST = DESKTOP-55HR556)(PORT = 1522))
+    (ADDRESS = (PROTOCOL = TCP)(HOST = DESKTOP-55HR556)(PORT = `1522`))
     (CONNECT_DATA =
       (SERVER = DEDICATED)
       (SERVICE_NAME = XE)
     )
   )
 ```
+
+`[참고]`
+|파일명|설명|
+|---|---|
+|tnsnames.ora|- 오라클 클라이언트에서 서버로 접속할 때 필요한 프로토콜, 포트번호, 서버주소, 인스턴스 등을 설정해 주는 파일</br>- 클라이언트에 위치</br>- 오라클 설치경로의 \network\admin 폴더안에 존재|
+|Listener.ora|- 오라클 서버에서 클라이언트의 요청을 듣고, 클라이언트와의 통신환경을 설정하는 파일.</br>- 오라클 클라이언트에서 서버로 접속할 때 필요한 프로토콜 및 포트 정보 등을 설정</br>- 오라클 서버에 존재 |
 #### SQL Developer 설정
 * 도구>환경설정 창을 열어 날짜 형식을 변경합니다.
 ![image](https://user-images.githubusercontent.com/111207627/184616253-c963e3dd-face-4957-9d48-d6aae8715f7b.png)<BR>
