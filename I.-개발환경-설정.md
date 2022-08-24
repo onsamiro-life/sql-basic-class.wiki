@@ -32,12 +32,7 @@
 ---
 
 ## 3. 소프트웨어 설치
-### 3.1 JDK 설치
-#### 다운 받은 파일을 더블 클릭하여 JDK를 설치합니다.
-* Next~를 클릭하며 설치를 완료해 봅니다.
- ![image](https://user-images.githubusercontent.com/111207627/184583627-8354757e-7090-4c33-aa60-5ddae25a424b.png)
-
-### 3.2 오라클 XE 설치
+### 3.1 오라클 XE 설치
 #### 다운 받은 zip파일 압축을 풀어 주세요.
 * OracleXE213_Win64\setup.exe를 "관리자 권한으로 실행"을 합니다.
 * 설치중 SYSTEM 계정의 비밀번호를 입력하게 되어 있어요. 비밀번호를 잘 기억해 두세요!
@@ -47,9 +42,7 @@
 * jdk가 설치되어 있지 않으면 먼저 설치를 해야 합니다.<br>
 * 윈도우즈의 로그인 사용자계정이 한글명인 경우는 영문명으로 계정을 생성하고 관리자 권한을 줍니다.<br>
 ```
-### 3.3 SQL Developer 설치
-#### SQL Developer를 설치합니다.
-* 먼저 오라클이 잘 설치되었는지 먼저 확인해 봅니다.
+* 오라클이 잘 설치되었는지 먼저 확인해 봅니다.
 * Windows 검색창에 SQL PLUS를 입력해서 실행해 봐요.<br>
 ![image](https://user-images.githubusercontent.com/111207627/184584342-57365521-97fc-4f13-83d9-a9890383808b.png)
 * SQL PLUS 프롬프트가 뜨면 사용자명과 앞서 오라클 설치시 입력했던 비밀번호를 입력해 봅니다.<br>
@@ -59,7 +52,16 @@
 select 'X' from dual;
 ```
 ![image](https://user-images.githubusercontent.com/111207627/184586103-61a2d6f9-8009-4061-a6a0-01ccd77c80f6.png)
+
+### 3.2 JDK 설치
+#### 다운 받은 파일을 더블 클릭하여 JDK를 설치합니다.
+* Next~를 클릭하며 설치를 완료해 봅니다.
+ ![image](https://user-images.githubusercontent.com/111207627/184583627-8354757e-7090-4c33-aa60-5ddae25a424b.png)
+
+### 3.3 SQL Developer 설치
+#### SQL Developer를 설치합니다.
 * 오라클 설치가 정상적으로 되었다면 SQL Developer의 압축을 풀고 sqldeveloper.exe 실행합니다.
+* 처음 실행파일 실행시 jdk 경로를 입력하게 되어 있는데, 이때 앞서 설치한 jdk 위치를 선택해 줍니다.
 * 설치가 완료되면 +를 클릭해서 데이터베이스 접속을 해 봅니다.
 ![image](https://user-images.githubusercontent.com/111207627/184586452-9e64ab3a-6c0e-47eb-b2be-1c0b5ca5116d.png)
 
