@@ -45,12 +45,12 @@
 * Windows 검색창에 SQL PLUS를 입력해서 실행해 봐요.<br>
 ![image](https://user-images.githubusercontent.com/111207627/186466958-b91656c0-0735-4364-8701-b276ca9cd73d.png)
 * SQL PLUS 프롬프트가 뜨면 사용자명과 앞서 오라클 설치시 입력했던 비밀번호를 입력해 봅니다.<br>
-![image](https://user-images.githubusercontent.com/111207627/184584888-1516bb91-70a9-470a-8ac6-d80b5e520d6f.png){: width="200" height="180"}
+![image](https://user-images.githubusercontent.com/111207627/184584888-1516bb91-70a9-470a-8ac6-d80b5e520d6f.png)
 * 쿼리 한번 날려 봅시다. 
 ```
 select 'X' from dual;
 ```
-![image](https://user-images.githubusercontent.com/111207627/184586103-61a2d6f9-8009-4061-a6a0-01ccd77c80f6.png){: width="200" height="180"}
+![image](https://user-images.githubusercontent.com/111207627/184586103-61a2d6f9-8009-4061-a6a0-01ccd77c80f6.png)
 
 ### 3.2 JDK 설치
 #### 다운 받은 파일을 더블 클릭하여 JDK를 설치합니다.
