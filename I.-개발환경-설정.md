@@ -16,7 +16,7 @@
 
 ### 2.2 JDK 다운로드
 #### JDK를 다운 받습니다. 오라클 설치 시에 필요해요. 이미 설치되어 있는 사람도 있을 텐데. 그렇다면 Skip
-* [JDK 다운로드](https://www.oracle.com/java/technologies/downloads/#java11-windows)
+* [JDK 다운로드](https://www.oracle.com/database/sqldeveloper/technologies/download/)
 * windows / x64 Installer : jdk-11.0.16_windows-x64_bin.exe
 
 ### 2.3 developer 다운로드
