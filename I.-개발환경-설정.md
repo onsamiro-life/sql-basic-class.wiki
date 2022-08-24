@@ -7,6 +7,8 @@
 #### 먼저 소프트웨어 다운로드 위한 오라클 사이트 계정 생성합니다.
 * [오라클 사이트](https://www.oracle.com/kr/index.html) 접속합니다.
 * 우측 상단에 "계정보기"를 클릭하여 계정을 만들고 생성된 계정으로 로그인합니다.
+![image](https://user-images.githubusercontent.com/111207627/186466642-6e3d71b6-a53e-4baa-bfb3-3d97cae3be72.png)
+
 
 ## 2. 소프트웨어 다운로드
 ### 2.1 오라클 XE 
