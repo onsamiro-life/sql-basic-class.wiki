@@ -25,7 +25,7 @@
 </ul>
 <h1><img src="https://user-images.githubusercontent.com/111207627/186042332-25387a61-a85c-4f0c-81ab-2af09e5be5e4.png">Join</h1>
 <ul>
-   <li><a href="">서브 쿼리</li>
+   <li><a href="https://github.com/onsamiro-life/sql-basic/wiki/Z9.-%EC%84%9C%EB%B8%8C%EC%BF%BC%EB%A6%AC">서브 쿼리</li>
 </ul>
 
 
