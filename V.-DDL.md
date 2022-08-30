@@ -70,7 +70,7 @@ RENAME 변경전 테이블 명 TO 변경후 테이블명
 
 #### 2.4 DROP TABLE : 테이블 삭제
 ```sql
-DROP TABLE 테이블명 [CASCADE CONSTRAINT]
+DROP TABLE 테이블명 [CASCADE]
 ```
 * CASCADE CONSTRAINT옵션은 해당 테이블과 관계가 있었던 참조되는 제약조건에 대해서도 삭제한다는 의미
 
@@ -79,3 +79,5 @@ DROP TABLE 테이블명 [CASCADE CONSTRAINT]
 TRUNCATE TABLE 테이블명;
 ```
 * 테이블의 데이터를 삭제하고, 저장 공간을 재사용 가능하도록 해제
+* 트리거나 무결성 제약에 영향을 주지 않음
+* ROLLBACK 정보를 만들지 않으므로 ROLLBACK 불가능, 대신 빠름
