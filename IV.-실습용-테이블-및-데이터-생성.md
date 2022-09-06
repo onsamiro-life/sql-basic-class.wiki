@@ -128,7 +128,7 @@ ALTER TABLE TB_ITEM_INFO ADD (CONSTRAINT PK_TB_ITEM_INFO PRIMARY KEY (ITEM_CD));
 
 CREATE TABLE TB_SALES
 (
-  SALES_DT         CHAR(8 BYTE)                 NOT NULL,   -- 등록일
+  SALES_DT         CHAR(8 BYTE)                 NOT NULL,   -- 판매일
   SEQ_NO           NUMBER(5)                    NOT NULL,   -- 일련번호
   PRODUCT_NM       VARCHAR2(20 BYTE),                       -- 상품명
   PRICE            NUMBER(10),                              -- 단가(원)
