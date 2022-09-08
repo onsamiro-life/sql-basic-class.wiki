@@ -6,7 +6,7 @@
 ## 1. 오라클 사이트 계정 생성
 #### 먼저 소프트웨어 다운로드 위한 오라클 사이트 계정 생성합니다.
 * [오라클 사이트](https://www.oracle.com/kr/index.html) 접속합니다.
-* 우측 상단에 "계정보기"를 클릭하여 계정을 만들고 생성된 계정으로 로그인합니다.
+* 우측 상단에 "계정보기"를 클릭하여 계정을 만들고 생성된 계정으로 로그인합니다.<br>
 ![image](https://user-images.githubusercontent.com/111207627/186466642-6e3d71b6-a53e-4baa-bfb3-3d97cae3be72.png)
 
 
@@ -18,6 +18,7 @@
 
 ### 2.2 SQL Developer 다운로드
 #### 오라클 클라이언트로는 SQL developer를 사용하겠습니다. SQL Plus, Toad, Orange 등 가지고 계신 SW가 있다면 그걸 사용하면 됩니다.
+
 * [SQL Developer 다운로드](https://www.oracle.com/database/sqldeveloper/technologies/download)
 * Windows 32-bit/64-bit
 
@@ -46,7 +47,7 @@
 ![image](https://user-images.githubusercontent.com/111207627/186466958-b91656c0-0735-4364-8701-b276ca9cd73d.png)
 * SQL PLUS 프롬프트가 뜨면 사용자명과 앞서 오라클 설치시 입력했던 비밀번호를 입력해 봅니다.<br>
 ![image](https://user-images.githubusercontent.com/111207627/184584888-1516bb91-70a9-470a-8ac6-d80b5e520d6f.png)
-* 쿼리 한번 날려 봅시다. 
+* 쿼리 한번 실행해 봅시다. 
 ```
 select 'X' from dual;
 ```
@@ -54,49 +55,19 @@ select 'X' from dual;
 
 ### 3.2 JDK 설치
 #### 다운 받은 파일을 더블 클릭하여 JDK를 설치합니다.
-* Next~를 클릭하며 설치를 완료해 봅니다.
+* Next~를 클릭하며 설치를 완료합니다.<br>
  ![image](https://user-images.githubusercontent.com/111207627/184583627-8354757e-7090-4c33-aa60-5ddae25a424b.png)
 
 ### 3.3 SQL Developer 설치
 #### SQL Developer를 설치합니다.
-* 오라클 설치가 정상적으로 되었다면 SQL Developer의 압축을 풀고 sqldeveloper.exe 실행합니다.
+* 오라클 설치가 정상적으로 되었다면 SQL Developer의 압축을 풀고 sqldeveloper 폴더를 c:\로 복사합니다.
+* sqldeveloper는 설치가 필요없으므로 sqldeveloper.exe 실행합니다.
 * 처음 실행파일 실행시 jdk 경로를 입력하게 되어 있는데, 이때 앞서 설치한 jdk 위치를 선택해 줍니다.
 * 설치가 완료되면 +를 클릭해서 데이터베이스 접속을 해 봅니다.
 ![image](https://user-images.githubusercontent.com/111207627/184586452-9e64ab3a-6c0e-47eb-b2be-1c0b5ca5116d.png)
 
----
-##### 1)  오라클을 여러번 설치하다 보면 포트정보가 1521이 아닐 수 있어요.
-- 그럴 땐 오라클 설치 폴더에 있는 tnsnames.ora에서 포트번호를 확인해 보세요.
-- 위치) C:\app\[user]\product\21c\homes\OraDB21Home1\network\admin
-##### 2) SQL Developer 실행시 tns 위치를 자동으로 스캔하게 되는데,  내 시스템의 tnsnames 위치와 달라 그럴 수 있습니다. <br> 설정에서 위치를 맞춰주세요
-- 도구>환경설정>데이터베이스>고급> Tnsnames 디렉토리에 위치를 설정합니다.
-![image](https://user-images.githubusercontent.com/111207627/189120261-04f0e2ad-5fa8-4b9d-b3ea-bec152982873.png)
-##### 3) 오라클 홈을 아래 경로로 설정하기도 합니다.
-- 위치) - 예를 들어 C:\app\user\product\21c\dbhomeXE\network\admin 위치에서 찾는다면
-- 그렇다면  tnsnames.ora를 해당 위치로 옮겨 주세요.
-
-
-```
-* tnsnames.ora 중 발췌
-XE =
-  (DESCRIPTION =
-    (ADDRESS = (PROTOCOL = TCP)(HOST = DESKTOP-55HR556)(PORT = `1522`))
-    (CONNECT_DATA =
-      (SERVER = DEDICATED)
-      (SERVICE_NAME = XE)
-    )
-  )
-```
-
----
-
-`[참고]`
-|파일명|설명|
-|---|---|
-|tnsnames.ora|- 오라클 클라이언트에서 서버로 접속할 때 필요한 프로토콜, 포트번호, 서버주소, 인스턴스 등을 설정해 주는 파일<br>- 클라이언트에 위치<br>- 오라클 설치경로의 \network\admin 폴더안에 존재|
-|Listener.ora|- 오라클 서버에서 클라이언트의 요청을 듣고, 클라이언트와의 통신환경을 설정하는 파일.<br>- 오라클 클라이언트에서 서버로 접속할 때 필요한 프로토콜 및 포트 정보 등을 설정<br>- 오라클 서버에 존재 |
 #### SQL Developer 설정
-* 도구>환경설정 창을 열어 날짜 형식을 변경합니다.
+* 도구>환경설정 창을 열어 날짜 형식을 변경합니다.<br>
 ![image](https://user-images.githubusercontent.com/111207627/184616253-c963e3dd-face-4957-9d48-d6aae8715f7b.png)<BR>
 
 | 항목 | 변경형식 |
@@ -105,6 +76,57 @@ XE =
 | 시간기록형식 | YYYY/MM/DD HH24:MI:SSXFF |
 | 시간기록 TZ형식 | YYYY/MM/DD HH24:MI:SSXFF TZR |
 
+
+---
+## 4. 오라클 환경에 대한 설명
+### 4.1 오라클 XE의 ORACLE_HOME
+* SQL Developer를 실행하면 자동으로 ORACLE_HOME을 감지하여 데이터베이스를 찾습니다. 궁극적으로는 tnsnames.ora 파일을 찾는 것입니다.
+![image](https://user-images.githubusercontent.com/111207627/189237784-56f1cdaf-ffe4-43f7-89cf-8a9d013b5068.png)
+- 오라클 홈 위치 C:\app\[로그인사용자]\product\21c\dbhomeXE\network\admin
+
+`여기서 잠깐`
+1) ORACLE_HOME에  tnsnames.ora 파일이 없다면 다음 위치의 파일을 복사하여 ORACLE_HOME에 복사합니다.
+-  C:\app\[로그인사용자]\product\21c\homes\OraDB21Home1\network\admin 이하에 있는 tnsnames.ora를
+-  C:\app\[로그인사용자]\product\21c\dbhomeXE\network\admin 에 복사
+
+2) 또는 SQL Developer 실행시 tns 위치를 자동으로 스캔하게 되는데,  내 시스템의 tnsnames 위치와 달라 그럴 수 있습니다. <br> 설정에서 위치를 맞춰주세요
+- 도구>환경설정>데이터베이스>고급> Tnsnames 디렉토리에 위치를 설정합니다.
+![image](https://user-images.githubusercontent.com/111207627/189120261-04f0e2ad-5fa8-4b9d-b3ea-bec152982873.png)
+
+3) 오라클을 여러번 설치하다 보면 포트정보가 1521이 아닐 수 있어요.
+- 그럴 땐 오라클 설치 폴더에 있는 tnsnames.ora에서 포트번호를 확인해 보세요.
+
+### 4.2 tnsnames.ora와 Listner.ora
+
+|파일명|설명|
+|---|---|
+|tnsnames.ora|- 오라클 클라이언트에서 서버로 접속할 때 필요한 프로토콜, 포트번호, 서버주소, 인스턴스 등을 설정해 주는 파일<br>- 클라이언트에 위치<br>- 오라클 설치경로의 \network\admin 폴더안에 존재|
+|Listener.ora|- 오라클 서버에서 클라이언트의 요청을 듣고, 클라이언트와의 통신환경을 설정하는 파일.<br>- 오라클 클라이언트에서 서버로 접속할 때 필요한 프로토콜 및 포트 정보 등을 설정<br>- 오라클 서버에 존재 |
+
+### 4.3 tnsnames.ora 파일을 살펴봅시다.(메모장으로 열어보세요.)
+```
+XE =
+  (DESCRIPTION =
+    (ADDRESS = (PROTOCOL = TCP)(HOST = DESKTOP-55HR556)(PORT = `1521`))
+    (CONNECT_DATA =
+      (SERVER = DEDICATED)
+      (SERVICE_NAME = XE)
+    )
+  )
+```
+
+|요소|설명|
+|---|---|
+|HOST = DESKTOP-55HR556|오라클을 설치한 PC 장치명|
+|PORT = `1521`|오라클 접속 포트|
+|SERVICE_NAME = XE|여러개의 인스턴스를 묶어서 하나로 제공하는 명칭, 개발환경에서는 SID와 동일|
+
+```sql
+-- SID 확인방법
+SELECT instance FROM v$thread;
+-- SERVICE_NAME 확인방법
+SELECT NAME, DB_UNIQUE_NAME FROM v$database;
+```
 
 
 
