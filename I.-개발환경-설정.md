@@ -64,11 +64,18 @@ select 'X' from dual;
 * 설치가 완료되면 +를 클릭해서 데이터베이스 접속을 해 봅니다.
 ![image](https://user-images.githubusercontent.com/111207627/184586452-9e64ab3a-6c0e-47eb-b2be-1c0b5ca5116d.png)
 
-```
-오라클을 여러번 설치하다 보면 포트정보가 1521이 아닐 수 있어요.
-그럴 땐 오라클 설치 폴더에 있는 tnsnames.ora에서 포트번호를 확인해 보세요.
-C:\app\[user]\product\21c\homes\OraDB21Home1\network\admin
-```
+---
+##### 1)  오라클을 여러번 설치하다 보면 포트정보가 1521이 아닐 수 있어요.
+- 그럴 땐 오라클 설치 폴더에 있는 tnsnames.ora에서 포트번호를 확인해 보세요.
+- 위치) C:\app\[user]\product\21c\homes\OraDB21Home1\network\admin
+##### 2) SQL Developer 실행시 tns 위치를 자동으로 스캔하게 되는데,  내 시스템의 tnsnames 위치와 달라 그럴 수 있습니다. <br> 설정에서 위치를 맞춰주세요
+- 도구>환경설정>데이터베이스>고급> Tnsnames 디렉토리에 위치를 설정합니다.
+![image](https://user-images.githubusercontent.com/111207627/189120261-04f0e2ad-5fa8-4b9d-b3ea-bec152982873.png)
+##### 3) 오라클 홈을 아래 경로로 설정하기도 합니다.
+- 위치) - 예를 들어 C:\app\user\product\21c\dbhomeXE\network\admin 위치에서 찾는다면
+- 그렇다면  tnsnames.ora를 해당 위치로 옮겨 주세요.
+
+
 ```
 * tnsnames.ora 중 발췌
 XE =
@@ -80,6 +87,8 @@ XE =
     )
   )
 ```
+
+---
 
 `[참고]`
 |파일명|설명|
