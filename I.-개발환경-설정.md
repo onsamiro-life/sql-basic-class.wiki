@@ -32,15 +32,20 @@
 ---
 
 ## 3. 소프트웨어 설치
-### 3.1 오라클 XE 설치
+### 3.1 JDK 설치
+#### 다운 받은 파일을 더블 클릭하여 JDK를 설치합니다.
+* Next~를 클릭하며 설치를 완료합니다.<br>
+ ![image](https://user-images.githubusercontent.com/111207627/184583627-8354757e-7090-4c33-aa60-5ddae25a424b.png)
+
+### 3.2 오라클 XE 설치
 #### 1) 다운 받은 zip파일 압축을 풀어 주세요.
 * OracleXE213_Win64\setup.exe를 "관리자 권한으로 실행"을 합니다.
 * 설치중 SYSTEM 계정의 비밀번호를 입력하게 되어 있어요. 비밀번호를 잘 기억해 두세요!
 * 설치하다 보면 다시 롤백을 하고 설치 오류를 발생시키는 경우가 있습니다.<br> 크게 3가지 문제가 있었어요.
 ```
-* setup.exe를 관리자 권한으로 실행해야 합니다.<br>
-* jdk가 설치되어 있지 않으면 먼저 설치를 해야 합니다.<br>
-* 윈도우즈의 로그인 사용자계정이 한글명인 경우는 영문명으로 계정을 생성하고 관리자 권한을 줍니다.<br>
+* setup.exe를 관리자 권한으로 실행해야 합니다.
+* jdk가 설치되어 있지 않으면 먼저 설치를 해야 합니다.
+* 윈도우즈의 로그인 사용자계정이 한글명인 경우는 영문명으로 계정을 생성하고 관리자 권한을 줍니다.
 ```
 #### 2) 대상폴더(Oracle이 설치될 위치)를 확인하고, 다음을 눌러 데이터베이스 시스템 계정(sys, system, PDBADMIN)의 비밀번호를 입력합니다.
 ![image](https://user-images.githubusercontent.com/111207627/192172239-df4dc9e1-8943-42d3-b493-5081035cc64e.png)
@@ -58,11 +63,6 @@ Oracle 홈 정보는 주의깊게 봐둡니다.
 select 'X' from dual;
 ```
 ![image](https://user-images.githubusercontent.com/111207627/184586103-61a2d6f9-8009-4061-a6a0-01ccd77c80f6.png)
-
-### 3.2 JDK 설치
-#### 다운 받은 파일을 더블 클릭하여 JDK를 설치합니다.
-* Next~를 클릭하며 설치를 완료합니다.<br>
- ![image](https://user-images.githubusercontent.com/111207627/184583627-8354757e-7090-4c33-aa60-5ddae25a424b.png)
 
 ### 3.3 SQL Developer 설치
 #### SQL Developer를 설치합니다.
