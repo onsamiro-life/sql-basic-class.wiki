@@ -37,7 +37,10 @@ GRANT RESOURCE, CONNECT, DBA   TO sqlgod;
 #### 이 사용자가 사용할 저장공간 즉 테이블 스페이스를 지정합니다.
 ```sql
 SELECT * FROM DBA_TABLESPACES; -- 전체 테이블 스페이스 조회
+```
+![image](https://user-images.githubusercontent.com/111207627/192173840-24ff81c9-1d97-474e-92ec-fe3789891861.png)
 
+```sql
 ALTER USER sqlgod DEFAULT TABLESPACE users;
           [유저명]                   [작업 테이블 스페이스]
 ALTER USER sqlgod TEMPORARY TABLESPACE temp;
