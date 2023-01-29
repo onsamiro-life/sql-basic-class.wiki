@@ -28,10 +28,6 @@
    <li><a href="https://github.com/onsamiro-life/sql-basic/wiki/Z8.-%EC%9C%88%EB%8F%84%EC%9A%B0-%ED%95%A8%EC%88%98-3)%EC%88%9C%EC%84%9C%ED%95%A8%EC%88%98">윈도우 함수-3)순서함수</li>
    <li><a href="https://github.com/onsamiro-life/sql-basic/wiki/Z8.-%EC%9C%88%EB%8F%84%EC%9A%B0-%ED%95%A8%EC%88%98-4)%EB%B9%84%EC%9C%A8%ED%95%A8%EC%88%98">윈도우 함수-4)비율함수</li>
 </ul>
-<h1><img src="https://user-images.githubusercontent.com/111207627/186042332-25387a61-a85c-4f0c-81ab-2af09e5be5e4.png">Join</h1>
-<ul>
-   <li><a href="https://github.com/onsamiro-life/sql-basic/wiki/Z9.-%EC%84%9C%EB%B8%8C%EC%BF%BC%EB%A6%AC">서브 쿼리</li>
-</ul>
 
 
 
